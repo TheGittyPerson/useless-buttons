@@ -19,7 +19,7 @@ unnecessary corners of the internet.
 
 ## How to use
 
-### 🌐 Live Version (GitHub Pages)
+### Live Version (GitHub Pages)
 
 You can use the button instantly here:
 
@@ -27,7 +27,7 @@ You can use the button instantly here:
 
 Open the link above. Locate the button. Press it (multiple times).
 
-### 💻 Run Locally
+### Run Locally
 
 If you'd like to run it on your own machine:
 1. Go to this repository on 
@@ -38,13 +38,6 @@ If you'd like to run it on your own machine:
 5. Open `index.html` on your browser
 
 No other installations are required.
-
----
-
-## ⚠️ Disclaimer
-
-This project does not collect, store, or process any user data.
-It exists purely for entertainment purposes :)
 
 ---
 
